@@ -1,32 +1,32 @@
 {
   "assets": {
     "linux_deb": {
-      "name": "krufter_app-1.8.0+0-linux.deb",
-      "sha256": "34f1c400cd46c742bc2c0bf9b58fc45ef4186fa07da6c5e954146c9dc7f9a51d",
-      "size": 25864346,
-      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.0/krufter_app-1.8.0+0-linux.deb"
+      "name": "krufter_app-1.8.1+0-linux.deb",
+      "sha256": "730261264b640ec15053b3be393108fc7386386040433cd6d2404c63579da0bc",
+      "size": 25943434,
+      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.1/krufter_app-1.8.1+0-linux.deb"
     },
     "linux_rpm": {
-      "name": "krufter_1.8.0_linux-x86_64.rpm",
-      "sha256": "3c6ad16908ab7a56246c2c7b3f39cf24975e035c3d4b379a3afcadb5bea0e9e1",
-      "size": 26079298,
-      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.0/krufter_1.8.0_linux-x86_64.rpm"
+      "name": "krufter_1.8.1_linux-x86_64.rpm",
+      "sha256": "cd3d61b94edeff9e40ecea45aa3f03e81eb5811a448c77ea6b8f02d72ec2a1f4",
+      "size": 26135462,
+      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.1/krufter_1.8.1_linux-x86_64.rpm"
     },
     "windows_exe": {
-      "name": "krufter_app-1.8.0+0-windows-setup.exe",
-      "sha256": "a0cd69aafba4c954201629499ea37d5598845c5cfc4ca2a5e39e610417ddf08a",
-      "size": 28012152,
-      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.0/krufter_app-1.8.0+0-windows-setup.exe"
+      "name": "krufter_app-1.8.1+0-windows-setup.exe",
+      "sha256": "14e289f0120639a9c81d377aa46f907cd42c3748d12e8772a25d9b8859149386",
+      "size": 28140382,
+      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.1/krufter_app-1.8.1+0-windows-setup.exe"
     },
     "windows_msix": {
-      "name": "krufter_app-1.8.0+0-windows.msix",
-      "sha256": "35c7abeb06768c8f63f71911caf68b3c539e84670c6ac1fee0d400befc33fdf8",
-      "size": 43576155,
-      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.0/krufter_app-1.8.0+0-windows.msix"
+      "name": "krufter_app-1.8.1+0-windows.msix",
+      "sha256": "0fe16b11e7b3ef36126f1793c27c1109cfa90ac4f393b7e17529bafe486e2420",
+      "size": 43764909,
+      "url": "https://github.com/KrufterApps/krufter-releases/releases/download/v1.8.1/krufter_app-1.8.1+0-windows.msix"
     }
   },
-  "notes_url": "https://github.com/KrufterApps/krufter-releases/releases/tag/v1.8.0",
-  "published_at": "2026-12-25T19:01:34Z",
-  "tag": "v1.8.0",
-  "version": "1.8.0"
+  "notes_url": "https://github.com/KrufterApps/krufter-releases/releases/tag/v1.8.1",
+  "published_at": "2026-12-27T13:31:27Z",
+  "tag": "v1.8.1",
+  "version": "1.8.1"
 }
